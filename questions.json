@@ -1,0 +1,134 @@
+{
+  "heading": "Adjective vs Adverb",
+  "topics": [
+    {
+      "heading": "Adjective vs Adverb",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Fill in the blank:<br> The word \"slow\" in \"The turtle is slow\" is an __________.",
+    "options": ["adverb", "adjective"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which word is an adverb in the sentence:<br> \"She finished her work very quickly\"?",
+    "options": ["Finished", "Her", "Quickly", "Very"],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Identify the adjective in the sentence:<br> \"The extremely tall building blocked the sunlight.\"",
+    "options": ["Extremely", "Tall", "Blocked", "Sunlight"],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Choose the correct adjective:<br> \"The _____ lake was crystal clear.\"",
+    "options": ["Large", "Largely", "Largeness", "Largest"],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which word is an adverb in the sentence:<br> \"She almost always arrives early\"?",
+    "options": ["Almost", "Always", "Arrives", "Early"],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the adjective in the sentence:<br> \"The rapidly flowing river was dangerous.\"",
+    "options": ["Rapidly", "Flowing", "River", "Dangerous"],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "Choose the adverb to complete the sentence:<br> \"She danced _____ during the recital.\"",
+    "options": ["Graceful", "Gracefully", "Gracefulness", "Gracious"],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which word is an adjective in the sentence:<br> \"The brightly lit room was spacious\"?",
+    "options": ["Brightly", "Lit", "Room", "Spacious"],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Which is the correct form to complete the sentence:<br> \"He plays the piano _____\"?",
+    "options": ["Good", "Well", "Goodly", "Better"],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Choose the adjective to complete the sentence: \"The _____ cake was delicious.\"",
+    "options": ["Sweetly", "Sweeter", "Sweet", "Sweetness"],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Which word is an adverb in the sentence:<br> \"He completed his homework exceptionally well\"?",
+    "options": ["Completed", "Homework", "Exceptionally", "Well"],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the adjective in the sentence: <br>\"The old man walked slowly.\"",
+    "options": ["Old", "Man", "Walked", "Slowly"],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Which word is an adverb in the sentence:<br> \"She usually arrives early\"?",
+    "options": ["She", "Usually", "Arrives", "Early"],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Choose the correct form to complete the sentence:<br> \"The artist painted the portrait _____.\"",
+    "options": ["Careful", "Carefulness", "Carefully", "Caring"],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the adjective and the adverb in the sentence:<br> \"The quickly moving car swerved to avoid the big pothole.\"",
+    "options": ["Quickly (adverb), big (adjective)", "Moving (adjective), swerved (adverb)", "Car (adjective), pothole (adverb)", "Swerved (adverb), quickly (adjective)"],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Identify the adjective and the adverb in the sentence:<br> \"She happily skipped down the narrow path.\"",
+    "options": ["Happily (adjective), narrow (adverb)", "Narrow (adjective), skipped (adverb)", "Skipped (adjective), happily (adverb)", "Happily (adverb), narrow (adjective)"],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "Identify the adjective and the adverb in the sentence:<br> \"The extremely tall man walked slowly.\"",
+    "options": ["Extremely (adjective), walked (adverb)", "Tall (adjective), slowly (adverb)", "Man (adjective), extremely (adverb)", "Walked (adjective), tall (adverb)"],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Identify the adjective and the adverb in the sentence:<br> \"The small bird chirped loudly from the tree.\"",
+    "options": ["Small (adjective), loudly (adverb)", "Bird (adjective), tree (adverb)", "Loudly (adjective), chirped (adverb)", "Small (adverb), loudly (adjective)"],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Choose the correct word to complete the sentence:<br> \"The child sang _____ at the concert.\"",
+    "options": ["Beautiful", "Beautifully", "Beauty", "Beautify"],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Identify the adjective in the sentence:<br> \"The quick brown fox jumps over the lazy dog.\"",
+    "options": ["Quick", "Brown", "Lazy", "All of the above"],
+    "answer": 3
+  }
+]
+
+
+
+
+    }
+  ]
+}
